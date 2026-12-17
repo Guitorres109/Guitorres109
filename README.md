@@ -1,6 +1,6 @@
 # 👋 Olá! Eu sou Guilherme Torres
 
-Sou estudante de **Desenvolvimento de Sistemas** e estou aprendendo sobre **GitHub**, **programação** e **criação de projetos web e mobile**. Tenho interesse especial em Front-end, Back-end, CyberSegurança e IOT.
+Sou tecnico de **Desenvolvimento de Sistemas** tenho conhecimentos em **GitHub**, **programação** e **criação de projetos web e mobile**. Tenho interesse especial em Back-end, CyberSegurança e Programação de Baixo Nível.
 
 ---
 
@@ -21,7 +21,6 @@ Sou estudante de **Desenvolvimento de Sistemas** e estou aprendendo sobre **GitH
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ### Mobile
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![React Native](https://img.shields.io/badge/-React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Kotlin](https://img.shields.io/badge/-Kotlin-0095D5?style=flat-square&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
@@ -55,8 +54,7 @@ Sou estudante de **Desenvolvimento de Sistemas** e estou aprendendo sobre **GitH
 
 ## 💡 Sobre Mim
 
-- 🎓 Atualmente estudo no **Sesi Guarulhos e no Senai Guarulhos**
-- 💻 Estou aprendendo **GitHub , programação e criação de projetos web e mobile .**
+- 🎓 Formado pelo **Sesi Guarulhos e Senai Guarulhos**
 - 🎯 Meu objetivo é ser **desenvolvedor full-stack**
 - 📚 Gosto de aprender sobre **Tecnologia e programação**
 - ✝ **"Não fui eu que ordenei a você? Seja forte e corajoso! Não se apavore nem desanime, pois o Senhor, o seu Deus, estará com você por onde você andar"** (Josué 1:9)
@@ -65,7 +63,7 @@ Sou estudante de **Desenvolvimento de Sistemas** e estou aprendendo sobre **GitH
 
 ## 📫 Como me encontrar
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-torres-063a362b7/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guibtorres)
 [![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/guibtorres)  
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Guitorres109)
 [![X(Twitter)](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://github.com/Guitorres109)
