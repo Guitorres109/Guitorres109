@@ -4,7 +4,7 @@ Sou tecnico de **Desenvolvimento de Sistemas** tenho conhecimentos em **GitHub**
 
 ---
 
-## 🎯 Tecnologias que estou aprendendo
+## 🎯 Meus Conhecimentos
 
 ### Front-End
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
